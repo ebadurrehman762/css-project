@@ -1,0 +1,187 @@
+:root {
+    --pv-bg: #f3f3f3;
+    --pv-dark: #191a23;
+    --pv-accent: #B9FF66;
+    --pv-dark-2: #292A32;
+}
+
+body {
+    background-color: var(--pv-bg);
+    color: var(--pv-dark);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    color: var(--pv-dark);
+}
+
+.navbar .nav-link {
+    color: var(--pv-dark);
+    font-weight: 500;
+}
+
+.hero-img {
+    max-height: 550px;
+    width: auto;
+}
+
+.section-badge {
+    background-color: var(--pv-accent);
+    border-radius: 7px;
+    padding: 4px 12px;
+    display: inline-block;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.service-card {
+    border: 2px solid var(--pv-dark);
+    border-radius: 35px;
+    background-color: var(--pv-bg);
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.service-card-accent {
+    background-color: var(--pv-accent);
+}
+
+.bg-highlight {
+    background: var(--pv-accent);
+    padding: 5px;
+}
+
+.bg-highlight-light {
+    background: var(--pv-bg);
+    padding: 5px;
+}
+
+.circle-icon {
+    width: 42px;
+    height: 42px;
+    background-color: var(--pv-dark);
+    border-radius: 100%;
+}
+
+.learn {
+    font-size: 18px;
+}
+
+
+.brands img {
+    max-height: 40px;
+    width: auto;
+}
+
+.process-accordion .process-item {
+    border: none;
+    margin-bottom: 20px;
+    border-radius: 25px !important;
+    overflow: hidden;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+}
+
+.process-accordion .accordion-button {
+    background-color: #f3f3f3;
+    color: var(--pv-dark);
+    font-size: 20px;
+    font-weight: 700;
+    padding: 30px;
+    box-shadow: none;
+}
+
+.process-accordion .accordion-button:not(.collapsed) {
+    background-color: var(--pv-accent);
+    color: var(--pv-dark);
+    box-shadow: none;
+}
+
+.process-accordion .accordion-button::after {
+    filter: none;
+}
+
+.process-accordion .step-number {
+    font-size: 24px;
+    font-weight: 700;
+    margin-right: 15px;
+}
+
+.process-accordion .step-title {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.process-accordion .accordion-body {
+    background-color: var(--pv-accent);
+    padding: 0 30px 30px 30px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.contact-form-wrap {
+    background-color: var(--pv-bg);
+    border-radius: 40px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-input {
+    border: 1px solid var(--pv-dark) !important;
+    background-color: #fff;
+    border-radius: 10px !important;
+    padding: 15px 20px !important;
+}
+
+.form-check-input:checked {
+    background-color: var(--pv-dark);
+    border-color: var(--pv-dark);
+}
+
+footer {
+    background-color: var(--pv-dark);
+    border-radius: 25px 25px 0 0;
+    margin-top: 45px;
+}
+
+.badge-green {
+    background-color: var(--pv-accent);
+    color: var(--pv-dark) !important;
+}
+
+.ftr-form {
+    background-color: var(--pv-dark-2);
+    border-radius: 14px;
+    align-self: flex-start;
+    flex-shrink: 0;
+}
+
+.ftr-email {
+    background-color: transparent !important;
+    border: 1px solid #fff !important;
+    color: #fff;
+    height: 48px;
+    width: 220px;
+    flex: 0 0 auto;
+    border-radius: 8px !important;
+}
+
+.ftr-email::placeholder {
+    color: #fff;
+}
+
+.ftr-subscribe-btn {
+    background-color: var(--pv-accent);
+    color: var(--pv-dark);
+    font-weight: 500;
+    white-space: nowrap;
+    height: 48px;
+    padding: 0 20px;
+    flex: 0 0 auto;
+    border-radius: 8px;
+}
+
+footer hr {
+    opacity: 0.3;
+}
